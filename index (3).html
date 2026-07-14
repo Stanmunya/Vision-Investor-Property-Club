@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vision Property Investors Club — The honest net yield calculator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- SECTION 1 — HERO -->
+<section class="hero">
+  <img class="sr-only" src="images/hero-apartment.jpg" width="1408" height="768" alt="Contemporary Cape Town apartment building with glass balconies, mountain slopes, and restrained coastal planting under an overcast sky." decoding="async" fetchpriority="high">
+  <div class="hero-inner scroll-reveal" data-scroll-reveal>
+    <div class="eyebrow">Vision Property Investors Club</div>
+    <h1>The best opportunities rarely make it to a listing.</h1>
+    <p>Because of who we work with, we sometimes hear about property before it's public. Join the club and you hear about it too.</p>
+    <a href="#join" class="hero-link">Join the club ↓</a>
+  </div>
+</section>
+
+<!-- SECTION 2 — JOIN -->
+<section id="join" class="section apply-section">
+  <div class="gilded-card apply-card">
+    <div class="eyebrow">By invitation</div>
+    <h2>Be the first to know.</h2>
+    <p>When something crosses our desk before it's listed, this is the list Ferdi tells first. No daily deal blasts. Just the things worth knowing about.</p>
+
+    <form id="apply-form">
+      <div class="field-row">
+        <div class="field">
+          <label for="apply-name">Name</label>
+          <div class="input-wrap"><input id="apply-name" placeholder="Your name"></div>
+        </div>
+        <div class="field">
+          <label for="apply-email">Email</label>
+          <div class="input-wrap"><input id="apply-email" type="email" placeholder="you@email.com"></div>
+        </div>
+      </div>
+      <div class="field">
+        <label for="apply-whatsapp">WhatsApp number</label>
+        <div class="phone-wrap">
+          <select id="apply-whatsapp-code" class="phone-code" aria-label="Country code"></select>
+          <input id="apply-whatsapp" type="tel" inputmode="tel" placeholder="82 000 0000">
+        </div>
+      </div>
+      <div class="hp-field">
+        <label for="apply-company">Company</label>
+        <input id="apply-company" name="company" type="text" autocomplete="off" tabindex="-1" aria-hidden="true">
+      </div>
+
+      <div class="consent-field">
+        <div class="consent-line">
+          <input id="apply-consent" name="marketingConsent" type="checkbox" aria-describedby="apply-consent-error">
+          <label for="apply-consent">I agree to receive property updates and insights from Ferdi by email/WhatsApp. See our <a href="privacy.html">Privacy Notice</a>.</label>
+        </div>
+        <div class="consent-error" id="apply-consent-error" role="alert"></div>
+      </div>
+      <button type="submit" class="btn-primary" id="apply-submit">Join the club</button>
+      <div class="form-disclaimer">Ferdi shares his own analysis as an investor. This is not financial advice.</div>
+      <div class="form-status" id="apply-status"></div>
+    </form>
+  </div>
+</section>
+
+<div class="footer-divider">
+  <div class="line"></div>
+  <div class="diamond"></div>
+  <div class="line"></div>
+</div>
+
+<!-- SECTION 3 — HOW THIS WORKS -->
+<section class="section how-section">
+  <div class="difference-inner how-inner scroll-reveal" data-scroll-reveal>
+    <div class="how-copy">
+      <div class="eyebrow">How this works</div>
+      <p class="difference-statement">Vision Property Investors Club sits inside the Vision Group, alongside Vision Real Estate Specialists. This network means sourcing is rarely cold -- it runs on industry relationships: off-market deals, distressed sales, and new developments before they reach the open market. Not everything gets shared publicly. If you're in the club, you hear about it.</p>
+    </div>
+    <figure class="how-image-frame">
+      <!-- AI-generated, verify before live: interim image accepted in Session 8/9 pending real/commissioned photography. -->
+      <img src="images/how-it-works-balcony.jpg" width="1408" height="768" alt="Concrete apartment facade with glass balconies, city buildings, mountain haze, and planting along the edge." loading="lazy" decoding="async">
+    </figure>
+  </div>
+</section>
+
+<div class="footer-divider">
+  <div class="line"></div>
+  <div class="diamond"></div>
+  <div class="line"></div>
+</div>
+
+<!-- SECTION 4 — THE CALCULATOR -->
+<section id="calculator" class="calc-wrap">
+  <div class="calc-inner">
+
+    <div class="calc-masthead rise-in">
+      <div class="eyebrow">Net yield calculator</div>
+      <h2>While you wait, see how Ferdi actually checks a deal.</h2>
+      <p>Most agents show you one number. This shows you three.</p>
+    </div>
+
+    <div class="gilded-card calc-card">
+
+      <!-- STEP 1 -->
+      <div class="eyebrow step-label">01 · Instant result</div>
+
+      <div class="field">
+        <label for="calc-price">Purchase price</label>
+        <div class="input-wrap">
+          <span class="input-prefix">R</span>
+          <input id="calc-price" inputmode="numeric" class="has-prefix" placeholder="2 400 000">
+        </div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="calc-rental">Expected monthly rental</label>
+          <div class="input-wrap">
+            <span class="input-prefix">R</span>
+            <input id="calc-rental" inputmode="numeric" class="has-prefix" placeholder="18 500">
+          </div>
+        </div>
+        <div class="field">
+          <label for="calc-bond">Monthly bond repayment</label>
+          <div class="input-wrap">
+            <span class="input-prefix">R</span>
+            <input id="calc-bond" inputmode="numeric" class="has-prefix" placeholder="21 200">
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-figure">
+        <div class="figure-label">Gross yield</div>
+        <div class="figure-value" id="calc-gross-value">0.0%</div>
+        <div class="figure-tagline">Most agents stop here. We don't.</div>
+      </div>
+
+      <!-- STEP 2 -->
+      <div id="calc-step2" hidden>
+        <div class="eyebrow step-label">02 · Make it honest</div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="calc-costs">Monthly costs — levy + rates</label>
+            <div class="input-wrap">
+              <span class="input-prefix">R</span>
+              <input id="calc-costs" inputmode="numeric" class="has-prefix" placeholder="2 800">
+            </div>
+          </div>
+          <div class="field">
+            <label for="calc-mgmt">Management fee</label>
+            <div class="input-wrap">
+              <input id="calc-mgmt" inputmode="decimal" class="has-suffix" placeholder="8">
+              <span class="input-suffix">%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-figure secondary">
+          <div class="figure-label">Net yield</div>
+          <div class="figure-value" id="calc-net-value">0.0%</div>
+
+          <div class="anatomy">
+            <div class="anatomy-summary">
+              <span class="gross-figure" id="calc-bar-gross-label">0.0%</span>
+              <span class="unit-label">gross</span>
+              <span class="arrow">→</span>
+              <span class="net-figure" id="calc-bar-net-label">0.0%</span>
+              <span class="unit-label net">net</span>
+            </div>
+
+            <div class="bar-track">
+              <div class="seg" id="calc-seg-0" style="width:0%; background:var(--gold-sheen);"></div>
+              <div class="seg levy" id="calc-seg-1" style="width:0%;"></div>
+              <div class="seg mgmt" id="calc-seg-2" style="width:0%;"></div>
+            </div>
+
+            <div class="bar-labels" id="calc-bar-labels">
+              <div class="label" id="calc-label-0">What you keep</div>
+              <div class="label" id="calc-label-1">Levy + rates</div>
+              <div class="label" id="calc-label-2">Management</div>
+            </div>
+            <div class="bar-loss" id="calc-bar-loss">Running at a loss</div>
+          </div>
+
+          <div class="figure-label" style="margin-top:34px;">Monthly cash flow</div>
+          <div style="font-family:var(--font-display); font-weight:500; font-size:52px; line-height:1; background:var(--gold-sheen); -webkit-background-clip:text; background-clip:text; color:transparent;" id="calc-cashflow-value">R 0</div>
+          <div class="figure-tagline">This is the number that actually matters.</div>
+        </div>
+      </div>
+
+      <!-- STEP 3 -->
+      <div id="calc-step3" hidden>
+        <div class="eyebrow step-label">03 · Unlock Ferdi's verdict</div>
+
+        <div class="field" style="margin-bottom:30px;">
+          <label id="calc-objective-label">What's your primary objective?</label>
+          <div class="pill-group" id="calc-objective-options" role="radiogroup" aria-labelledby="calc-objective-label">
+            <button type="button" class="pill" role="radio" aria-checked="false" data-value="Yield income">Yield income</button>
+            <button type="button" class="pill" role="radio" aria-checked="false" data-value="Capital growth">Capital growth</button>
+            <button type="button" class="pill" role="radio" aria-checked="false" data-value="Both">Both</button>
+          </div>
+        </div>
+
+        <div class="field" style="margin-bottom:38px;">
+          <label id="calc-timeline-label">When are you looking to invest?</label>
+          <div class="pill-group" id="calc-timeline-options" role="radiogroup" aria-labelledby="calc-timeline-label">
+            <button type="button" class="pill" role="radio" aria-checked="false" data-value="Next 90 days">Next 90 days</button>
+            <button type="button" class="pill" role="radio" aria-checked="false" data-value="6–12 months">6–12 months</button>
+            <button type="button" class="pill" role="radio" aria-checked="false" data-value="Still exploring">Still exploring</button>
+          </div>
+        </div>
+
+        <form id="calc-gate-form">
+          <div class="field-row" style="margin-bottom:22px;">
+            <div class="field">
+              <label for="calc-name">Name</label>
+              <div class="input-wrap"><input id="calc-name" placeholder="Your name"></div>
+            </div>
+            <div class="field">
+              <label for="calc-email">Email</label>
+              <div class="input-wrap"><input id="calc-email" type="email" placeholder="you@email.com"></div>
+            </div>
+          </div>
+          <div class="field" style="margin-bottom:32px;">
+            <label for="calc-whatsapp">WhatsApp number</label>
+            <div class="phone-wrap">
+              <select id="calc-whatsapp-code" class="phone-code" aria-label="Country code"></select>
+              <input id="calc-whatsapp" type="tel" inputmode="tel" placeholder="82 000 0000">
+            </div>
+          </div>
+          <div class="hp-field">
+            <label for="calc-company">Company</label>
+            <input id="calc-company" name="company" type="text" autocomplete="off" tabindex="-1" aria-hidden="true">
+          </div>
+
+          <div class="consent-field">
+            <div class="consent-line">
+              <input id="calc-consent" name="marketingConsent" type="checkbox" aria-describedby="calc-consent-error">
+              <label for="calc-consent">I agree to receive property updates and insights from Ferdi by email/WhatsApp. See our <a href="privacy.html">Privacy Notice</a>.</label>
+            </div>
+            <div class="consent-error" id="calc-consent-error" role="alert"></div>
+          </div>
+          <button type="submit" class="btn-primary" id="calc-submit">Get Ferdi's verdict</button>
+          <div class="form-disclaimer">Ferdi shares his own analysis as an investor. This is not financial advice.</div>
+          <div class="form-status" id="calc-gate-status"></div>
+        </form>
+
+        <div class="verdict-box" id="calc-verdict" hidden>
+          <div class="eyebrow">Ferdi's verdict</div>
+          <div class="verdict-text" id="calc-verdict-text"></div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="calc-footer">Vision Property Investors Club · By invitation</div>
+  </div>
+</section>
+
+<!-- SECTION 5 — WHY THIS IS DIFFERENT -->
+<section class="section honest-section">
+  <div class="difference-inner scroll-reveal" data-scroll-reveal>
+    <img class="sr-only" src="images/honest-difference-coastal.jpg" width="1376" height="768" alt="Overcast Cape Peninsula-style coastal landscape with rocky slopes, ocean water, and low foreground planting." loading="lazy" decoding="async">
+    <div class="eyebrow">The honest difference</div>
+
+    <p class="difference-statement">Gross yield is what agents quote. Net yield is what lands in your account.</p>
+    <div class="hr-divider"></div>
+    <p class="difference-statement">Most Cape Town buy-to-let deals look better on paper than they perform. We show you both.</p>
+    <div class="hr-divider"></div>
+    <p class="difference-statement">Ferdi shares what he actually looks at. Not a sales pitch. Not a listing. <em>His analysis.</em></p>
+  </div>
+</section>
+
+<!-- SECTION 6 — FOOTER -->
+<footer class="site-footer">
+  <div class="site-footer-inner scroll-reveal" data-scroll-reveal>
+    <div class="footer-copy">
+      Vision Property Investors Club · Part of the Vision Group · visionres.co.za<br>
+      See our <a href="privacy.html">Privacy Notice</a> for how we handle your information.
+    </div>
+  </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/verdicts.js"></script>
+<script src="js/app.js"></script>
+<script src="js/calculator.js"></script>
+</body>
+</html>
